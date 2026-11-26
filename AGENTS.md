@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture
+- Access is an email allowlist (`allowed_users`); RLS uses `is_allowed()`/`is_admin()` matching the JWT email, and `_authenticated/route.tsx` signs out non-listed users. Why: invite-only app, roles managed by admins without touching auth.
