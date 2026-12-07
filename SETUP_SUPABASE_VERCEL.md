@@ -1,6 +1,6 @@
 # Guía de Configuración: Supabase Propio + Vercel
 
-Este proyecto ya está desacoplado de Lovable (`@lovable.dev/cloud-auth-js` y `@lovable.dev/vite-tanstack-config` fueron eliminados). Sigue estos pasos para conectarlo a tu propia base de datos de Supabase y desplegarlo en Vercel.
+Sigue estos pasos para conectar este proyecto a tu propia base de datos de Supabase y desplegarlo en Vercel.
 
 ---
 

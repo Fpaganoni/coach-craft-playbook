@@ -30,23 +30,13 @@ Create a clean two-tab interface:
 - **UI Style:** Clean, sporty, and modern dashboard aesthetic (dark/light mode friendly, high contrast, mobile-responsive so coaches can check drills right on the pitch). Use Lucide icons and Tailwind CSS.
 - **Database:** Connect with Supabase (PostgreSQL + Auth) with proper Row Level Security (RLS) policies so only authenticated users in `allowed_users` can read drills, and only `'admin'` users can insert/update/delete drills and manage `allowed_users`.
 
-This project was built with [Lovable](https://lovable.dev).
+## Setup & Deployment
 
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/aa5b2bd9-38f7-436b-b279-2f824f2c0598).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+See [SETUP_SUPABASE_VERCEL.md](./SETUP_SUPABASE_VERCEL.md) for instructions on setting up your Supabase database, authentication providers, and Vercel deployment.
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+npm install
 npm run dev
 ```
