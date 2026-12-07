@@ -4,7 +4,6 @@ import { Lock, Mail, ShieldAlert, Trophy } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { supabase } from "@/integrations/supabase/client";
-import { lovable } from "@/integrations/lovable";
 import { DENIED_MESSAGE, getAccess } from "@/lib/access";
 
 export const Route = createFileRoute("/login")({
@@ -75,8 +74,11 @@ function LoginPage() {
 
   async function google() {
     setError(null);
-    const r = await lovable.auth.signInWithOAuth("google", { redirect_uri: `${window.location.origin}/login` });
-    if (r.error) setError("No se pudo iniciar sesión con Google.");
+    const { error: oauthErr } = await supabase.auth.signInWithOAuth({
+      provider: "google",
+      options: { redirectTo: `${window.location.origin}/login` },
+    });
+    if (oauthErr) setError("No se pudo iniciar sesión con Google.");
   }
 
   return (
